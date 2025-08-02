@@ -1,0 +1,9 @@
+<!ELEMENT web-app (servlet+,servlet-mapping+,welcome-file-list)>
+<!ATTLIST web-app version NMTOKEN #REQUIRED>
+<!ELEMENT servlet (servlet-name,servlet-class)>
+<!ELEMENT servlet-name (#PCDATA)>
+<!ELEMENT servlet-class (#PCDATA)>
+<!ELEMENT servlet-mapping (servlet-name,url-pattern)>
+<!ELEMENT url-pattern (#PCDATA)>
+<!ELEMENT welcome-file-list (welcome-file)>
+<!ELEMENT welcome-file (#PCDATA)>
